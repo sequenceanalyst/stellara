@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stellara Grand Exhibition | Stellara</title>
+<meta name="description" content="A large-scale event in Eridani City celebrating Pokémon battling and the achievements of Trainers throughout the region.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../assets/event.css">
+</head>
+<body class="ev" data-route="events/stellara-grand-exhibition" data-root="../../" data-layout="event">
+<div id="site-header"></div>
+<main id="main" tabindex="-1">
+
+<!-- ============ EVENT PAGE TEMPLATE: edit the text between the markers; copy _templates/event.html for a new event ============ -->
+
+<!-- 1. HEADER. Image: put the file in assets/art/ and change the two src paths. Status: "ev-live" = running now; use "ev-live over" and the word CONCLUDED when it has ended. -->
+<header class="ev-stage">
+  <img class="ev-back" src="../../assets/art/stellara-grand-exhibition.jpg" alt="" aria-hidden="true">
+  <div class="ev-wrap ev-stage-in">
+    <div class="ev-txt">
+      <p class="ev-crumb"><a href="../../">Home</a> / <a href="../">Events</a> / <b>Stellara Grand Exhibition</b></p>
+      <span class="ev-live"><i></i>Live event</span>
+      <h1>Stellara Grand Exhibition</h1>
+      <p class="ev-sub">A large-scale event celebrating Pokémon battling and the achievements of Trainers throughout the region.</p>
+      <p class="ev-kick">Stellara Pokémon League × Stellara Trial Association</p>
+      <a class="ev-btn" href="https://discord.com/channels/1566310030675026010/1576394299463966912" target="_blank" rel="noopener" data-thread>Join</a>
+    </div>
+    <figure class="ev-fit">
+      <div class="ev-fit-box" style="--w:520px">
+        <img src="../../assets/art/stellara-grand-exhibition.jpg" alt="Artwork for the Stellara Grand Exhibition" width="736" height="736">
+        <button class="ev-grip" type="button" aria-label="Drag to resize image. Arrow keys also work." title="Drag the corner left or right to resize"></button>
+      </div>
+      <div class="ev-tools"><span>Image size</span><button type="button" data-w="320">Small</button><button type="button" data-w="520">Medium</button><button type="button" data-w="max">Original</button></div>
+      <figcaption class="ev-cap">Image: [credit]</figcaption>
+    </figure>
+  </div>
+</header>
+
+<!-- 2. TICKER: one span per activity name (it repeats by itself). -->
+<div class="ev-ticker" aria-hidden="true"><div>
+  <span>Exhibition Battles</span><span>Gym Leader Recruitment</span><span>Stellara Trial Association Showcase</span><span>Meet the League</span><span>Corporate Exhibition and Sponsorships</span><span>Community Activities</span>
+</div></div>
+
+<div class="ev-body">
+
+<!-- 3. ABOUT + EVENT INFO. Where: link the place page. Thread: paste the exact Discord forum channel or post link into the two data-thread buttons. -->
+<div class="ev-intro">
+  <div>
+    <h2 class="ev-sec ev-rv" id="about">About the event</h2>
+    <p class="ev-lead ev-rv">Organized by the Stellara Pokémon League and Stellara Trial Association, the Stellara Grand Exhibition is a large-scale event celebrating Pokémon battling and the achievements of Trainers throughout the region. The exhibition brings together aspiring Trainers, experienced competitors, Gym Leaders, prominent organizations and businesses to promote Stellara's competitive opportunities. Visitors can participate in exhibition battles, attend demonstrations, meet influential figures and explore opportunities for Gym leadership, sponsorships and the Stellara Trials.</p>
+  </div>
+  <aside class="ev-facts ev-rv" aria-label="Event information">
+    <h3>Event info</h3>
+    <dl>
+      <dt>Hosts</dt><dd>Stellara Pokémon League · Stellara Trial Association</dd>
+      <dt>Where</dt><dd><a href="../../region/settlements/eridani-city/">Eridani City</a></dd>
+      <dt>Open to</dt><dd>Visitors of all backgrounds and experience levels</dd>
+    </dl>
+    <a class="ev-btn" href="https://discord.com/channels/1566310030675026010/1576394299463966912" target="_blank" rel="noopener" data-thread>Join</a>
+  </aside>
+</div>
+
+<!-- 4. ACTIVITIES. One <article> per activity. Colour class: ev-league, ev-assoc, ev-biz or ev-all. Number the cards 01, 02 ... -->
+<h2 class="ev-sec ev-rv" id="activities">Event activities</h2>
+<p class="ev-hint">Scroll sideways →</p>
+<div class="ev-snap" tabindex="0" aria-label="Event activities, scroll sideways">
+  <article class="ev-slide ev-rv ev-league" style="--i:0"><div class="ev-big" aria-hidden="true">01</div><span class="ev-tag ev-league">League</span><h3>Exhibition Battles</h3><p>Designated arenas host friendly battles between Trainers of varying experience levels, alongside scheduled demonstrations featuring Gym Leaders and professional competitors. League representatives observe participating Trainers to identify promising talent.</p></article>
+  <article class="ev-slide ev-rv ev-league" style="--i:1"><div class="ev-big" aria-hidden="true">02</div><span class="ev-tag ev-league">League</span><h3>Gym Leader Recruitment</h3><p>The Stellara Pokémon League provides aspiring Gym Leaders with opportunities to meet current leaders, learn about their responsibilities and participate in informal evaluations. Promising candidates may receive invitations for further consideration following the exhibition.</p></article>
+  <article class="ev-slide ev-rv ev-assoc" style="--i:2"><div class="ev-big" aria-hidden="true">03</div><span class="ev-tag ev-assoc">Trial Association</span><h3>Stellara Trial Association Showcase</h3><p>Association representatives introduce visitors to the Stellara Trials through presentations, demonstrations and simplified exercises. These activities highlight the physical, mental and strategic demands of the Trials without exposing participants to the dangers of official challenges.</p></article>
+  <article class="ev-slide ev-rv ev-league" style="--i:3"><div class="ev-big" aria-hidden="true">04</div><span class="ev-tag ev-league">League</span><h3>Meet the League</h3><p>Prominent League figures, including Gym Leaders and accomplished Trainers, make scheduled appearances to interact with visitors, answer questions and share their experiences. Activities include public interviews, autograph sessions and demonstrations, with a special appearance expected from Stellara's reigning Champion.</p></article>
+  <article class="ev-slide ev-rv ev-biz" style="--i:4"><div class="ev-big" aria-hidden="true">05</div><span class="ev-tag ev-biz">Businesses</span><h3>Corporate Exhibition and Sponsorships</h3><p>Businesses from across Stellara showcase their products, services and technologies through dedicated booths and demonstrations. Participating companies also seek prospective sponsored Trainers, providing opportunities to meet representatives and learn about available sponsorship programs.</p></article>
+  <article class="ev-slide ev-rv ev-all" style="--i:5"><div class="ev-big" aria-hidden="true">06</div><span class="ev-tag ev-all">Everyone</span><h3>Community Activities</h3><p>Food vendors, merchandise stalls, interactive exhibits and entertainment performances provide recreational opportunities throughout the exhibition. Visitors can socialize, meet representatives from regional organizations and establish connections with other members of Stellara's Pokémon community.</p></article>
+</div>
+
+<!-- 5. EVENT LOG. Add one .ev-post per important moment, newest first. Colour class on the post sets the day's colour. -->
+<h2 class="ev-sec ev-rv" id="log">Event log</h2>
+<div class="ev-feed">
+  <div class="ev-post ev-assoc"><div class="ev-ts"><b>Day 1</b></div><div class="ev-pb"><h3>Doors open</h3><p>Crowds fill the grounds as League and Association banners rise together. The Trial Showcase tent is packed by midday.</p></div></div>
+</div>
+<p class="ev-empty">More moments will appear here as the event unfolds.</p>
+
+</div>
+</main>
+<div id="site-footer"></div>
+<script src="../../assets/site-data.js"></script>
+<script src="../../assets/site.js"></script>
+<script src="../../assets/event.js"></script>
+</body>
+</html>

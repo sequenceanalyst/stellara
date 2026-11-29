@@ -44,6 +44,29 @@ var SITE = {
    "icon": "flag"
   },
   {
+   "route": "events",
+   "title": "Events",
+   "parent": "",
+   "layout": "category",
+   "nav": "Events",
+   "icon": "star"
+  },
+  {
+   "route": "events/stellara-grand-exhibition",
+   "title": "Stellara Grand Exhibition",
+   "parent": "events",
+   "layout": "event",
+   "icon": "trophy",
+   "kind": "Live event",
+   "desc": "A large-scale event in Eridani City celebrating Pokémon battling and the achievements of Trainers throughout the region.",
+   "related": [
+    "region/settlements/eridani-city",
+    "activities/pokemon-league",
+    "activities/stellara-trials",
+    "activities/sponsorships"
+   ]
+  },
+  {
    "route": "commerce",
    "title": "Pokémart & Trading",
    "parent": "",
